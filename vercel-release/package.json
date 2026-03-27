@@ -1,0 +1,9 @@
+{
+  "name": "trading-dashboard-vercel-release",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Vercel deploy package for trading dashboard",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
